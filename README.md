@@ -4,8 +4,8 @@ Computer Engineering student passionate about software development, cybersecurit
 
 ## 🚀 Currently Working On
 - Improving my software development skills
-- Building Flutter and Python projects
-- Learning more about cybersecurity and networking
+- Building projects
+- Learning more about AI and networking
 
 ## 🛠️ Tech Stack
 - Python • Java • C++
