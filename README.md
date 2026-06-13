@@ -1,6 +1,6 @@
 ## Hi, I'm Talal 👋
 
-Computer Engineering student passionate about software development, cybersecurity, networking, and building real-world projects.
+Computer Engineering student passionate about software development, artificial intelligence, networking, and building real-world projects.
 
 ## 🚀 Currently Working On
 - Improving my software development skills
