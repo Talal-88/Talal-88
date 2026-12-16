@@ -52,6 +52,15 @@ A Random Forest model trained on 1,000 patient records (97.6% cross-validated ac
 
 **Focus areas:** LLMs · RAG · AI Agents · NLP · Computer Vision · Vector Search · REST APIs
 
+## GitHub Achievements
+
+<a href="https://github.com/Talal-88/github-achievements-card">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-achievements-card.vercel.app/api/card?user=Talal-88&theme=dark">
+    <img alt="GitHub achievement progress for Talal-88" src="https://github-achievements-card.vercel.app/api/card?user=Talal-88">
+  </picture>
+</a>
+
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Talal_Al--Bulushi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talal-al-bulushi)
