@@ -1,13 +1,13 @@
-## Hi, I'm Talal 👋
+## Hi, I'm Talal
 
 **Computer Engineering** in Muscat, Oman, focused on **AI and software engineering**.
 I build LLM applications, RAG pipelines and multi-agent AI systems, from retrieval and local model inference to backend APIs.
 
-- 🎓 B.Eng. Computer Engineering, National University, Oman (graduating June 2027)
-- 💼 Former Software Engineering Intern at **Onsor Company**: RAG-based autocompletion and real-time eye tracking
-- 🔭 Open to **AI/ML Engineer**, **Software Engineer** and **Graduate Trainee** roles
+- B.Eng. Computer Engineering, National University, Oman (graduating June 2027)
+- Former Software Engineering Intern at **Onsor Company**: RAG-based autocompletion and real-time eye tracking
+- Open to **AI/ML Engineer**, **Software Engineer** and **Graduate Trainee** roles
 
-## 🚀 Featured Projects
+## Featured Projects
 
 **Evidence Intelligence System: Multi-Agent AI for Digital Forensics** (Capstone, 2026)
 A fully offline desktop application in which 12 specialised AI agents analyse chats, emails, documents and screenshots to support criminal investigations. A local LLM flags suspicious messages with an F1 score of up to 0.84, more than double a keyword-search baseline, and every AI result is traceable to its source evidence.
@@ -25,7 +25,7 @@ A real-time computer vision eye-tracking system that controls the mouse through 
 A Random Forest model trained on 1,000 patient records (97.6% cross-validated accuracy, 100% recall in testing), served through a Flask web app with rule-based explanations.
 `Python` `scikit-learn` `Flask`
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -52,7 +52,7 @@ A Random Forest model trained on 1,000 patient records (97.6% cross-validated ac
 
 **Focus areas:** LLMs · RAG · AI Agents · NLP · Computer Vision · Vector Search · REST APIs
 
-## 📫 Contact
+## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Talal_Al--Bulushi-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talal-al-bulushi)
 [![Email](https://img.shields.io/badge/Email-talal.albulushi88@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:talal.albulushi88@gmail.com)
