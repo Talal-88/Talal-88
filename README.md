@@ -3,7 +3,7 @@
 **Computer Engineering** in Muscat, Oman, focused on **AI and software engineering**.
 I build LLM applications, RAG pipelines and multi-agent AI systems, from retrieval and local model inference to backend APIs.
 
-- B.Eng. Computer Engineering, National University, Oman (graduating June 2027)
+- B.Eng. Computer Engineering, National University, Oman (graduating Jan 2027)
 - Former Software Engineering Intern at **Onsor Company**: RAG-based autocompletion and real-time eye tracking
 - Open to **AI/ML Engineer**, **Software Engineer** and **Graduate Trainee** roles
 
