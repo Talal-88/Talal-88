@@ -13,6 +13,10 @@ I build LLM applications, RAG pipelines and multi-agent AI systems, from retriev
 A fully offline desktop application in which 12 specialised AI agents analyse chats, emails, documents and screenshots to support criminal investigations. A local LLM flags suspicious messages with an F1 score of up to 0.84, more than double a keyword-search baseline, and every AI result is traceable to its source evidence.
 `Python` `LLMs` `Multi-Agent Systems` `Ollama` `FAISS` `PySide6`
 
+**[Road Damage Edge](https://github.com/Talal-88/road-damage-edge): Crack Detection in the Browser** (2026) · [Live demo](https://talal-88.github.io/road-damage-edge/)
+A YOLO11n detector that finds cracks in road photos on the visitor's own device, so no photo is uploaded. Compressed to INT8 (5.5 MB to 3.3 MB, mAP50 0.637 to 0.623), trained for blur, glare and low light, and able to flag photos unlike its training data.
+`Python` `PyTorch` `YOLO` `ONNX Runtime` `JavaScript` `Docker`
+
 **Personalised Autocompletion System** (Onsor internship, 2026)
 A RAG pipeline that learns each user's vocabulary and writing style from feedback, combining hybrid FAISS + BM25 retrieval, a local LLM and reranking behind a FastAPI web app.
 `Python` `RAG` `FAISS` `FastAPI` `Hugging Face`
