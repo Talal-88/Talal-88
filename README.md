@@ -25,7 +25,7 @@ A RAG pipeline that learns each user's vocabulary and writing style from feedbac
 A real-time computer vision eye-tracking system that controls the mouse through two glasses-mounted cameras, with Kalman filtering and a hands-free gaze-typing keyboard.
 `Python` `Computer Vision` `Kalman Filter`
 
-**CardioCare AI: Heart Disease Risk Prediction** (2025)
+**[CardioCare AI](https://github.com/Talal-88/heart-disease-ai): Heart Disease Risk Prediction** (2025)
 A Random Forest model trained on 1,000 patient records (97.6% cross-validated accuracy, 100% recall in testing), served through a Flask web app with rule-based explanations.
 `Python` `scikit-learn` `Flask`
 
